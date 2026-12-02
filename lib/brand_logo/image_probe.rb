@@ -30,7 +30,7 @@ module BrandLogo
 
     sig { params(body: String).returns(T::Boolean) }
     def self.icon?(body)
-      body.bytesize >= 4 && (body.unpack('v2') in [0, 1 | 2])
+      body.bytesize >= 4 && [[0, 1], [0, 2]].include?(body.unpack('v2'))
     end
 
     sig { params(body: String).returns(Result) }
