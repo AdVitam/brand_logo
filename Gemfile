@@ -18,5 +18,5 @@ end
 group :test do
   gem 'rspec',     '~> 3.13'
   gem 'simplecov', require: false
-  gem 'webmock',   '~> 3.23'
+  gem 'webmock',   '~> 4.0'
 end
