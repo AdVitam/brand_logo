@@ -54,7 +54,7 @@ RSpec.describe BrandLogo::Http::Session do
     fetch('https://example.com/ranged', range: 0..1)
     fetch
 
-    expect(WebMock).to(have_requested(:get, url).with { |request| !request.headers.key?('Range') })
+    expect(WebMock).to(have_requested(:get, url).with(headers: hash_excluding('Range')))
   end
 
   it 'truncates the body at max_bytes' do
