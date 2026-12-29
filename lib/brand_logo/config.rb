@@ -49,12 +49,6 @@ module BrandLogo
       validate!
     end
 
-    # Data#with skips initialize before Ruby 3.3, which would bypass coercion and validation.
-    sig { params(changes: T.untyped).returns(Config) }
-    def with(**changes)
-      self.class.new(**to_h, **changes)
-    end
-
     # Identifies the settings that change which icon wins, so cached results never leak across them.
     sig { returns(String) }
     def cache_digest

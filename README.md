@@ -135,7 +135,7 @@ statically in CI, and at runtime the gem uses `sorbet-runtime` only if your bund
 
 ## Requirements
 
-- Ruby >= 3.2
+- Ruby >= 3.3
 
 ## Contributing
 

@@ -107,6 +107,10 @@ RSpec.describe BrandLogo::Config do
     it 'rejects invalid values' do
       expect { config.with(prefer: :nope) }.to raise_error(BrandLogo::ValidationError)
     end
+
+    it 'coerces the changed values' do
+      expect(config.with(min_size: 32).min_size).to eq(BrandLogo::Dimensions.coerce(32))
+    end
   end
 
   describe '#cache_digest' do
