@@ -14,7 +14,7 @@ Gem::Specification.new do |spec|
                      'candidate and returns the best one.'
   spec.homepage    = 'https://github.com/AdVitam/brand_logo'
   spec.license     = 'MIT'
-  spec.required_ruby_version = '>= 3.2'
+  spec.required_ruby_version = '>= 3.3'
 
   spec.metadata = {
     'rubygems_mfa_required' => 'true',
